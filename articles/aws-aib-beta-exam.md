@@ -3,7 +3,7 @@ title: "AWS Certified AI Business Strategist（AIB）のベータ試験を受け
 emoji: "📝"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: [aws, awscertification, ai, claude]
-published: false
+published: true
 ---
 この記事は「[ちょっと毎日書いてみようかしら たくみ アドベントカレンダー](https://qiita.com/advent-calendar/2026/takumi-everyday)」2日目の記事です。
 
