@@ -64,8 +64,6 @@ AWSのサービスでは、Amazon Bedrock、Amazon SageMaker AI、Amazon Quick �
 
 同じ日に、AWS CAF for AI のホワイトペーパーを題材にしたナレーション付きの動画も作ってもらいました。
 
-動画の作り方については、また別の記事で書こうと思います！
-
 ## 公式の練習問題集を解く
 AWS Skill Builder の公式練習問題集（Official Practice Question Set）の日本語版を、試験の前夜に解き終えました。
 前夜です。ギリギリです笑
@@ -87,11 +85,9 @@ Credlyのバッジも、通常の認定バッジに加えて、早期取得者�
 - 公式ガイドでは、AWS CAF for AI と Responsible AI Lens も推奨される知識に挙がっています
 
 # 最後に
-明日以降のどこかで、Claudeで学習動画を作った話も書く予定です。
+受けている間は自信がまったくなく、全体的に難しい試験でした。
+特に、選択肢のニュアンスやAIの責任範囲まわりは悩みどころでした。
+それでも、1週間毎日1時間くらいの勉強で合格できました。
 
 自信ゼロでも合格できた、というお話でした。ちゃんちゃん。
 
-# 参考
-- AWS Certified AI Business Strategist（AIB-C01）試験ガイド（AWSドキュメント）
-- Introducing AWS Certified AI Business Strategist（AWS Training and Certification Blog）
-- AWS クラウド導入フレームワーク：人工知能、機械学習、および生成 AI（AWS ホワイトペーパー）
