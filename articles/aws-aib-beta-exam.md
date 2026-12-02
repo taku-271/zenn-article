@@ -6,7 +6,7 @@ topics: [aws, awscertification, ai, claude]
 published: false
 publication_name: "uniformnext"
 ---
-この記事は「ちょっと毎日書いてみようかしら たくみ アドベントカレンダー」2日目の記事です。
+この記事は「[ちょっと毎日書いてみようかしら たくみ アドベントカレンダー](https://qiita.com/advent-calendar/2026/takumi-everyday)」2日目の記事です。
 
 # はじめに
 こんにちは、たくみです。
