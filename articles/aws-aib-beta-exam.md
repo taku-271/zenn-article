@@ -4,6 +4,7 @@ emoji: "📝"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: [aws, awscertification, ai, claude]
 published: true
+publication_name: "uniformnext"
 ---
 この記事は「[ちょっと毎日書いてみようかしら たくみ アドベントカレンダー](https://qiita.com/advent-calendar/2026/takumi-everyday)」2日目の記事です。
 この記事は「[ユニフォームネクスト Advent Calendar 2026](https://qiita.com/advent-calendar/2026/uniformnext)」3日目の記事です。
