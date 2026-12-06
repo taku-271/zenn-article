@@ -5,7 +5,7 @@ type: "idea" # tech: 技術記事 / idea: アイデア
 topics: [claude, claudecode, 日報, 自動化]
 published: false
 ---
-この記事は「[ちょっと毎日書いてみようかしら たくみ アドベントカレンダー](https://qiita.com/advent-calendar/2026/takumi-everyday)」6日目の記事です。
+この記事は「[ちょっと毎日書いてみようかしら たくみ アドベントカレンダー](https://qiita.com/advent-calendar/2026/takumi-everyday)」7日目の記事です。
 
 # はじめに
 こんにちは、たくみです。
