@@ -6,6 +6,8 @@ topics: [2026, aws, ai, auth0, jaws]
 published: false
 publication_name: "uniformnext"
 ---
+この記事は「[ユニフォームネクスト Advent Calendar 2026](https://qiita.com/advent-calendar/2026/uniformnext)」20日目の記事です。
+
 # はじめに
 こんにちは、たくみです。
 今年もあと少しで終わってしまいます。
