@@ -3,7 +3,7 @@ title: "2026年を振り返って"
 emoji: "🤖"
 type: "idea"
 topics: [2026, aws, ai, auth0, jaws]
-published: false
+published: true
 publication_name: "uniformnext"
 ---
 この記事は「[ユニフォームネクスト Advent Calendar 2026](https://qiita.com/advent-calendar/2026/uniformnext)」20日目の記事です。
